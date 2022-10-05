@@ -11,4 +11,4 @@ List of all available commands [here](https://github.com/LazyPanda07/Localizatio
 
 `LocalizationUtils.exe ProjectLocalization debug_build bin\debug\out`
 
-`LocalizationUtils.exe ProjectLocalization relase_build bin/release/out`
+`LocalizationUtils.exe ProjectLocalization release_build bin/release/out`
